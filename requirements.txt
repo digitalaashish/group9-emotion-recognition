@@ -1,0 +1,15 @@
+accelerate
+h5py
+ipykernel
+jupyter
+matplotlib
+numpy
+pandas
+Pillow
+scikit-learn
+scipy
+seaborn
+torch
+torchvision
+tqdm
+transformers

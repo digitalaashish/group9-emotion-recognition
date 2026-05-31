@@ -1,0 +1,50 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and local secrets
+.env
+.env.*
+
+# Large datasets and generated outputs
+data/
+datasets/
+images/
+emotic/
+EMOTIC/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.mat
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+
+# Model checkpoints and experiment artifacts
+checkpoints/
+models/
+runs/
+outputs/
+wandb/
+mlruns/
+*.pt
+*.pth
+*.ckpt
+
+# Operating system files
+.DS_Store
+Thumbs.db
