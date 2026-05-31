@@ -89,7 +89,7 @@ These folders are ignored by Git so that the repository remains lightweight and 
 Add the final Google Drive dataset link here before submission:
 
 ```text
-Google Drive dataset link: <insert shareable Google Drive link>
+Google Drive dataset link: https://drive.google.com/drive/folders/1VhE2ahFOdX7QK4acarVCsUqGa5FpV4WN?usp=sharing
 ```
 
 ### Environment Configuration
