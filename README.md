@@ -84,12 +84,9 @@ EMOTIC/
 
 These folders are ignored by Git so that the repository remains lightweight and suitable for public sharing.
 
-### Dataset Link Placeholder
-
-Add the final Google Drive dataset link here before submission:
-
-```text
-Google Drive dataset link: https://drive.google.com/drive/folders/1VhE2ahFOdX7QK4acarVCsUqGa5FpV4WN?usp=sharing
+### Dataset Link
+```
+https://drive.google.com/drive/folders/1VhE2ahFOdX7QK4acarVCsUqGa5FpV4WN?usp=drive_link
 ```
 
 ### Environment Configuration
